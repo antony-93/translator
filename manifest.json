@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Translator",
+  "description": "Translate the selected text automatically.",
+  "version": "1.0",
+  "content_scripts": [
+    {
+        "js": ["translate.js"],
+        "css": ["style.css"],
+        "matches": ["<all_urls>"]
+    }
+  ]
+}
